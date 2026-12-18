@@ -1,0 +1,11 @@
+[package]
+name = "day08"
+version.workspace = true
+edition.workspace = true
+
+[[bin]]
+name = "day08"
+path = "src/main.rs"
+
+[dependencies]
+utils = { workspace = true }
